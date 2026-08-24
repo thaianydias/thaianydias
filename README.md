@@ -28,12 +28,19 @@
 
 ---
 
-### 🛠️ Conhecimentos e Ferramentas
+### 🛠️ Conhecimentos, Ferramentas e Certificados
 
 ![Cybersecurity](https://img.shields.io/badge/Cibersegurança-FFD700?style=for-the-badge&logo=shield&logoColor=black)
 ![Networks](https://img.shields.io/badge/Redes-FFD700?style=for-the-badge&logo=cisco&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FFD700?style=for-the-badge&logo=linux&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-FFD700?style=for-the-badge&logo=github&logoColor=black)
+
+
+[![Cisco - Introdução à Cibersegurança](https://img.shields.io/badge/Cisco-Introdução%20à%20Cibersegurança-28A745?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/70a1c4af-ab83-426e-8db2-9fcb2d00ffff/public_url)
+
+[![Cisco - Noções básicas de redes](https://img.shields.io/badge/Cisco-Noções%20básicas%20de%20redes-007BFF?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/0df67fc5-2e09-4985-bbff-bab393e88fb7/public_url)
+
+[![Cisco - Dispositivos de rede e configuração inicial](https://img.shields.io/badge/Cisco-Dispositivos%20de%20rede%20e%20configuração%20inicial-007BFF?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/3ffdf928-d624-4822-95b4-056cbdde4bb5/public_url)
 
 ---
 
