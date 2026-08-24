@@ -30,14 +30,11 @@
 - 🌱 **Curiosa por natureza, gosto de entender como as coisas funcionam e colocar conhecimento em prática.**
 
 ---
-
-### 🛠️ Conhecimentos, Ferramentas e Certificados
+### 🛠️ Ferramentas e Certificados
 
 ![Cybersecurity](https://img.shields.io/badge/Cibersegurança-FFD700?style=for-the-badge&logo=shield&logoColor=black)
 ![Networks](https://img.shields.io/badge/Redes-FFD700?style=for-the-badge&logo=cisco&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-FFD700?style=for-the-badge&logo=linux&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-FFD700?style=for-the-badge&logo=github&logoColor=black)
-
 
 [![Cisco - Introdução à Cibersegurança](https://img.shields.io/badge/Cisco-Introdução%20à%20Cibersegurança-28A745?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/70a1c4af-ab83-426e-8db2-9fcb2d00ffff/public_url)
 
