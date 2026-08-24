@@ -20,7 +20,7 @@
 ### 👩‍💻 Sobre Mim
 
 - 🎓 Graduanda em **Segurança da Informação** pelo **Centro Universitário Senac**.
-- 📚 Aluna dO **Projeto Mulher Digital** (Junior Achievement Brasil), aprofundando conhecimentos em cibersegurança, infraestrutura e redes com foco em ecossistemas Cisco.
+- 📚 Aluna do **Projeto Mulher Digital** (Junior Achievement Brasil), aprofundando conhecimentos em cibersegurança, infraestrutura e redes com foco em ecossistemas Cisco.
 - 💼 Experiência prévia com atendimento ao cliente e suporte operacional no setor de telecomunicações.
 - 📜 Possuo certificação em **Técnico de Enfermagem** (COREN-RJ).
 
