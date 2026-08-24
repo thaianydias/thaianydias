@@ -30,10 +30,12 @@
 - 🌱 **Curiosa por natureza, gosto de entender como as coisas funcionam e colocar conhecimento em prática.**
 
 ---
+
 ### 🛠️ Ferramentas e Certificados
 
 ![Cybersecurity](https://img.shields.io/badge/Cibersegurança-FFD700?style=for-the-badge&logo=shield&logoColor=black)
 ![Networks](https://img.shields.io/badge/Redes-FFD700?style=for-the-badge&logo=cisco&logoColor=black)
+![Cisco Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-FFD700?style=for-the-badge&logo=cisco&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-FFD700?style=for-the-badge&logo=github&logoColor=black)
 
 [![Cisco - Introdução à Cibersegurança](https://img.shields.io/badge/Cisco-Introdução%20à%20Cibersegurança-28A745?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/70a1c4af-ab83-426e-8db2-9fcb2d00ffff/public_url)
@@ -46,14 +48,14 @@
 
 ### 🎯 Foco e Objetivos
 
-- 🎧 **Curto Prazo:** Atuar em **Suporte de TI / Help Desk / Operações NOC & SOC**, aplicando habilidades de resolução de problemas e atendimento de excelência.
-- 🛡️ **Longo Prazo:** Atuação sólida e contínua na área de **Segurança da Informação e Cibersegurança**
+- **Curto Prazo:** Conquistar um **estágio em NOC, SOC ou Redes**, colocando em prática meus conhecimentos e desenvolvendo experiência na área de Tecnologia.
+- **Longo Prazo:** Construir uma carreira em **Segurança da Informação e Cibersegurança**, com foco em aprendizado contínuo e evolução técnica.
 
 ---
 
 <div align="center">
 
-✨ *Focada em aprendizado contínuo, processos eficientes e transição sólida para a área de Tecnologia.*
+✨ *Aprendendo, praticando e construindo minha transição para a Tecnologia, um passo de cada vez.*
 
 </div>
 
