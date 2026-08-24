@@ -23,12 +23,11 @@
 
 ### 👩‍💻 Sobre Mim
 
-- 🎓 Graduanda em **Segurança da Informação** pelo **Centro Universitário Senac**.
-- 📚 Aluna do **Projeto Mulher Digital** (Junior Achievement Brasil), aprofundando conhecimentos em cibersegurança, infraestrutura e redes de computadores.
-- 💼 Experiência prévia com atendimento ao cliente e suporte operacional no setor de telecomunicações.
-- 📜 Possuo certificação em **Técnico de Enfermagem** (COREN-RJ).
-
-
+- 🎓 Graduanda em **Segurança da Informação** pelo **SENAC**.
+- 🛡️ Aluna do **Projeto Mulher Digital** (JA Brasil), com foco em **cibersegurança, redes e infraestrutura**.
+- 🌐 Em formação em **Redes, Cisco e Python**, com foco em aplicação prática.
+- 💼 Experiência em **Backoffice Técnico**, atuando com **SLAs, ajustes de linhas e serviços e escalonamento para TI**.
+- 🌱 **Curiosa por natureza, gosto de entender como as coisas funcionam e colocar conhecimento em prática.**
 
 ---
 
