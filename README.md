@@ -5,9 +5,18 @@
 </div>
 
 
+
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColor_list=a1c4fd,ffcdd2&height=200&section=header&text=Thaiany%20Dias&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=Construindo%20minha%20transição%20para%20a%20Tecnologia%2C%20com%20foco%20em%20Redes%2C%20Segurança%20da%20Informação%20e%20Cibersegurança&descSize=18&descColor=ffffff&descAlignY=55&descAlign=50)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColor_list=a1c4fd,ffcdd2&height=200&section=header&text=Thaiany%20Dias&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=Em%20transição%20para%20Tecnologia%20%7C%20Redes%20e%20Cibersegurança&descSize=18&descColor=ffffff&descAlignY=55&descAlign=50)
+
+</div>
+
+
+
+<div align="center">
+
+### Construindo minha transição para a Tecnologia, com foco em Redes, Segurança da Informação e Cibersegurança.
 
 </div>
 
