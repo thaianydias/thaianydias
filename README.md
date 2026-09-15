@@ -44,6 +44,7 @@
 
 [![Cisco - Dispositivos de rede e configuração inicial](https://img.shields.io/badge/Cisco-Dispositivos%20de%20rede%20e%20configuração%20inicial-007BFF?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/3ffdf928-d624-4822-95b4-056cbdde4bb5/public_url)
 
+[![Cisco](https://img.shields.io/badge/CISCO-0D1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7)](LINK_DA_SUA_INSIGNIA_AQUI)[![Python Essentials 1](https://img.shields.io/badge/PYTHON%20ESSENTIALS%201-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)](https://www.credly.com/badges/7120a4a0-0923-4677-9dc5-a649035edf59/public_url)
 ---
 
 ### 🎯 Foco e Objetivos
